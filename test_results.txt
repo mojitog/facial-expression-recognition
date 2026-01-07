@@ -1,0 +1,23 @@
+Test Loss: 1.6276, Test Acc: 0.6080
+Classification Report:
+              precision    recall  f1-score   support
+
+       angry       0.53      0.50      0.51       958
+     disgust       0.82      0.46      0.59       111
+        fear       0.53      0.39      0.45      1024
+       happy       0.79      0.84      0.81      1774
+     neutral       0.53      0.56      0.54      1233
+         sad       0.44      0.54      0.48      1247
+    surprise       0.81      0.71      0.76       831
+
+    accuracy                           0.61      7178
+   macro avg       0.64      0.57      0.59      7178
+weighted avg       0.61      0.61      0.61      7178
+Confusion Matrix:
+[[ 479    2   83   66  121  190   17]
+ [  25   51    5    9    5   16    0]
+ [ 114    3  399   65  131  253   59]
+ [  50    0   31 1485  105   82   21]
+ [  76    2   48  109  690  292   16]
+ [ 123    3  113   97  216  674   21]
+ [  36    1   75   60   39   34  586]]
