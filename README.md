@@ -4,7 +4,7 @@ This Gradio app uses a ResNet-18 model fine-tuned in PyTorch to classify facial 
 
 ## Demo 
 
-[demo](/imgs/happyimage.png)
+[!demo](/imgs/happyimage.png)
 
 ## Run locally
 
