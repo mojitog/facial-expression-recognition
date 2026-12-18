@@ -1,8 +1,10 @@
 ﻿# Facial Expression Recognition
 
-[Try the live demo on Hugging Face](https://huggingface.co/spaces/MojitoKap/Facial-Expression-Recognition) | [View test results](test_results.txt)
-
 This Gradio app uses a ResNet-18 model fine-tuned in PyTorch to classify facial expressions in portraits. Upload a photo to see predictions for seven labels: **angry**, **disgust**, **fear**, **happy**, **neutral**, **sad**, and **surprise**.
+
+## Demo 
+
+[demo](/imgs/happyimage.png)
 
 ## Run locally
 
